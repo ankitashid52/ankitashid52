@@ -28,7 +28,7 @@
   <img src="./label-tower.svg" alt="Contribution tower" width="760" />
 </p>
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution tower" width="760" />
+  <img src="./tower.svg" alt="3D contribution tower" width="760" />
 </p>
 
 <p align="center">
